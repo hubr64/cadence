@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Minuteur d'intervalles",
+  "description": "Application PWA sportive pour vos étirements et votre gainage du matin : minuteur par intervalles configurable, guidage vocal et sonore, historique local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
